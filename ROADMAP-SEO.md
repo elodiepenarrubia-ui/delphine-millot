@@ -28,7 +28,7 @@ Dernière mise à jour : 2026-10-30 (fin de journée — photos intégrées).
 
 ## Priorité 4 — Contenu
 
-- [ ] 1 à 2 articles de blog par mois. **Premier article saisonnier publié le 2026-10-29 : « Offrir un massage pour Noël »** (`blog/offrir-massage-noel-carte-cadeau-brignoles.html`). Prochaines pistes : Saint-Valentin (massage duo), réflexologie plantaire chinoise (nouveauté à faire connaître), massage anti-stress, Qi Gong débutant, jambes lourdes l'été (drainage).
+- [ ] 1 à 2 articles de blog par mois. **Premier article saisonnier publié le 2026-10-29 : « Offrir un massage pour Noël »** (`blog/offrir-massage-noel-carte-cadeau-brignoles.html`). **Article du 2026-12-01 : « Réflexologie plantaire chinoise à Brignoles : à quoi s'attendre pour une première séance »** (`blog/reflexologie-plantaire-chinoise-premiere-seance-brignoles.html`). Prochaines pistes : Saint-Valentin (massage duo), massage anti-stress, Qi Gong débutant, jambes lourdes l'été (drainage).
 - [ ] Tenir `blog/index.json`, `blog/index.html` et `sitemap.xml` à jour à chaque publication.
 
 ## Priorité 5 — Liens locaux (backlinks & citations)
